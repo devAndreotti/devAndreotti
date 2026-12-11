@@ -346,15 +346,14 @@ Portão determinístico com ratchet matemático upward-only (impede queda de cob
 
 <td width="50%" valign="top">
 
-<a href="https://github.com/devAndreotti/ai-memory">
+<a href="https://github.com/akitaonrails/ai-memory">
   <img src="./assets/projects/ai-memory.png" alt="AI-Memory Architecture" width="100%" />
 </a>
 
 ### 🧠 AI-Memory · Memória para Agentes
-[![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/devAndreotti/ai-memory)
 [![Fork](https://img.shields.io/badge/Fork-Akita_ai--memory-DEA584?style=for-the-badge&logo=rust&logoColor=black)](https://github.com/akitaonrails/ai-memory)
 
-Fork do ai-memory do Fabio Akita (akitaonrails). Servidor MCP em Rust para persistência de contexto entre agentes autônomos de código, viabilizando handoffs sem perda arquitetural.
+Uso e estendo, num fork privado, o ai-memory do Fabio Akita (akitaonrails). Servidor MCP em Rust para persistência de contexto entre agentes autônomos de código, viabilizando handoffs sem perda arquitetural.
 
 ![Rust](https://img.shields.io/badge/Rust-DEA584?style=flat-square&logo=rust&logoColor=black)
 ![MCP](https://img.shields.io/badge/MCP-412991?style=flat-square&logo=anthropic&logoColor=white)
@@ -374,7 +373,7 @@ Fork do ai-memory do Fabio Akita (akitaonrails). Servidor MCP em Rust para persi
 
 ### ❄️ Frosted Motion Folio
 [![Demo](https://img.shields.io/badge/Live-Demo-FF4500?style=for-the-badge&logo=googlechrome&logoColor=white)](https://devandreotti.com/)
-[![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/devAndreotti/frosted-motion-folio-v2)
+[![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/devAndreotti/motion-folio)
 
 Portfólio interativo com estética de vidro fosco, Three.js sob demanda com hardware 3D interativo, blog bilíngue sincronizado, gerador de currículo ATS nativo em PDF e rotas na Cloudflare Edge.
 
